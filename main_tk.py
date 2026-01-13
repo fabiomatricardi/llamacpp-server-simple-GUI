@@ -28,7 +28,7 @@ class LlamaTkApp:
     def __init__(self, root: tk.Tk):
         self.root = root
         self.root.title("Llama.cpp Server Control (Tk)")
-        self.root.geometry("700x260")
+        self.root.geometry("700x350")
 
         self.app_dir = get_app_dir()
         self.config_path = self.app_dir / CONFIG_NAME
